@@ -1,0 +1,24 @@
+# Python 虚拟环境
+.venv/
+venv/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+
+# 环境变量和敏感配置
+.env
+.env.*
+!.env.example
+
+# 本地数据库
+instance/
+*.db
+*.sqlite3
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 测试缓存
+.pytest_cache/
