@@ -1,0 +1,5 @@
+@import "tailwindcss";
+:root { color-scheme: light; }
+body { background: #f7f5ef; color: #171916; }
+.font-serif { font-family: Georgia, "Times New Roman", serif; }
+::selection { background: #f0b59a; color: #171916; }

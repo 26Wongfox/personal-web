@@ -1,0 +1,4 @@
+import Link from "next/link";
+type NavLink = { label: string; href: "/experience" | "/projects" | "/writing" | "/about" };
+const links: NavLink[] = [{ label: "经历", href: "/experience" }, { label: "项目", href: "/projects" }, { label: "文章", href: "/writing" }, { label: "关于", href: "/about" }];
+export function Nav() { return <header className="sticky top-0 z-10 border-b border-[#d8d2c5]/70 bg-[#f7f5ef]/90 backdrop-blur"><nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"><Link href="/" className="font-serif text-lg font-bold tracking-tight">Wongfox<span className="text-[#d66b3d]">.</span></Link><div className="flex items-center gap-5 text-sm text-[#5f625b]">{links.map(({ label, href }) => <Link className="transition hover:text-[#171916]" key={href} href={href}>{label}</Link>)}<Link className="rounded-full bg-[#171916] px-4 py-2 text-[#f7f5ef]" href="/contact">联系我</Link></div></nav></header>; }

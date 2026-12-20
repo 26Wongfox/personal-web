@@ -1,0 +1,5 @@
+import { z } from "zod";
+import { createClient } from "@/lib/supabase/server";
+const itemSchema = z.object({ name: z.string().trim().min(1).max(100) });
+export async function GET() { const supabase = await createClient(); if (!supabase) return Response.json({ error: "Supabase 未配置" }, { status: 503 }); const { data, error } = await supabase.from("items").select("id,name,created_at").order("created_at", { ascending: false }); if (error) return Response.json({ error: error.message }, { status: 500 }); return Response.json({ data }); }
+export async function POST(request: Request) { const parsed = itemSchema.safeParse(await request.json().catch(() => null)); if (!parsed.success) return Response.json({ error: "name 必须是 1-100 个字符" }, { status: 400 }); const supabase = await createClient(); if (!supabase) return Response.json({ error: "Supabase 未配置" }, { status: 503 }); const { data, error } = await supabase.from("items").insert(parsed.data).select().single(); if (error) return Response.json({ error: error.message }, { status: 500 }); return Response.json({ data }, { status: 201 }); }

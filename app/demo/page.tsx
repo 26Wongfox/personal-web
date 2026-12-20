@@ -1,0 +1,3 @@
+"use client";
+import { useEffect, useState } from "react";
+export default function DemoPage() { const [status, setStatus] = useState("检查中…"); useEffect(() => { fetch("/api/health").then(r => r.json()).then(d => setStatus(d.status === "ok" ? "API 正常" : "API 返回异常")).catch(() => setStatus("API 不可用")); }, []); return <main className="mx-auto max-w-3xl px-6 py-16"><h1 className="text-3xl font-bold">示例页面</h1><p className="mt-3 text-slate-600">这里演示浏览器调用 API。当前状态：<strong>{status}</strong></p><div className="mt-8 rounded-xl bg-slate-50 p-6"><p className="font-medium">下一步练习</p><ol className="mt-3 list-decimal space-y-2 pl-5 text-slate-600"><li>修改这个页面的标题。</li><li>在 <code>app/api</code> 新增一个 API。</li><li>为 API 添加 Vitest 或 Playwright 测试。</li></ol></div></main>; }

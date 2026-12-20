@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { articles } from "@/content/profile";
+export default function WritingPage() { return <main className="mx-auto max-w-4xl px-5 py-20"><p className="text-sm text-[#d66b3d]">Writing</p><h1 className="mt-3 font-serif text-5xl">文章与思考</h1><p className="mt-6 text-lg leading-8 text-[#5f625b]">记录数据分析、增长诊断、AI Agent 和独立开发中的方法与判断。</p><div className="mt-14 divide-y divide-[#d8d2c5]">{articles.map((article) => <Link href={`/writing/${article.slug}` as never} className="block py-7 transition hover:text-[#d66b3d]" key={article.slug}><p className="text-xs text-[#d66b3d]">{article.category} · {article.date}</p><h2 className="mt-3 font-serif text-2xl">{article.title}</h2><p className="mt-3 text-[#5f625b]">{article.excerpt}</p></Link>)}</div></main>; }

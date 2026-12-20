@@ -1,38 +1,39 @@
+# Personal Website
 
-# Personal Web
+黄智宽的个人专业品牌网站，展示数据分析、用户增长、数据产品和 AI Agent 实践。
 
-一个基于 Python 和 Flask 开发的个人网站。
+## 本地开发
 
-## 项目目标
+```bash
+pnpm install
+pnpm run doctor
+pnpm dev
+```
 
-从零开始学习 Web 全栈开发，实现个人网站的开发、
-测试、代码管理、服务器部署及后续维护。
+打开 <http://localhost:3000>。
 
-## 技术栈
+## 项目文档
 
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
+- [项目目标与技术决策](PROJECT.md)
+- [任务看板](TASKS.md)
+- [当前交接状态](HANDOFF.md)
+- [网站验收](EVALS.md)
+- [品牌定位](docs/research/BRAND_POSITIONING.md)
+- [内容盘点](docs/research/CONTENT_INVENTORY.md)
+- [设计方向](docs/design/DESIGN_DIRECTION.md)
+- [竞品研究](docs/research/COMPETITOR_RESEARCH.md)
 
-## 本地启动
+## 内容维护
 
-在创建并激活虚拟环境后，执行：
+个人简介、经历、项目和文章入口维护在 `content/profile.ts`。新增公开内容前先检查隐私和事实来源，再更新 `TASKS.md` 与测试。
 
-    python -m pip install -r requirements.txt
-    python app.py
+## 部署
 
-浏览器访问：
+生产发布前执行：
 
-http://127.0.0.1:5000
+```bash
+pnpm run doctor:strict
+pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm test:e2e
+```
 
-## 开发进度
-
-- [x] 创建 GitHub 仓库
-- [x] 搭建本地开发环境
-- [x] 实现基础 Flask Web 服务
-- [ ] 开发网站首页
-- [ ] 实现数据库功能
-- [ ] 开发博客系统
-- [ ] 部署网站
+Vercel、域名、分析工具和最终联系方式需要账号与本人授权后配置。
