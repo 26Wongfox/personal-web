@@ -24,6 +24,6 @@ export const projects = [
 ];
 
 export const articles = [
-  { slug: "ai-analysis-agent-notes", title: "把数据分析经验变成 AI Agent 的几个问题", category: "AI 实践", date: "2026-12-20", excerpt: "从指标口径、业务上下文和结果验证三个角度记录分析 Agent 的建设思考。" },
-  { slug: "growth-diagnosis-framework", title: "增长诊断先从用户路径开始", category: "增长分析", date: "2026-12-20", excerpt: "如何把活跃波动拆成可观察、可归因、可行动的问题。" },
+  { slug: "ai-analysis-agent-notes", type: "ai-practice", title: "把数据分析经验变成 AI Agent 的几个问题", category: "AI 实践", date: "2026-12-20", excerpt: "从指标口径、业务上下文和结果验证三个角度记录分析 Agent 的建设思考。" },
+  { slug: "growth-diagnosis-framework", type: "growth", title: "增长诊断先从用户路径开始", category: "增长分析", date: "2026-12-20", excerpt: "如何把活跃波动拆成可观察、可归因、可行动的问题。" },
 ];

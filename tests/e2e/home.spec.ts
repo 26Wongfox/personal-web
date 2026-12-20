@@ -14,4 +14,8 @@ test("core navigation pages are reachable", async ({ page }) => {
     await page.goto(path);
     await expect(page.locator("main")).toBeVisible();
   }
+  await page.goto("/writing");
+  await expect(page.getByText("用户路径分析，先从问题选择模型")).toBeVisible();
+  await page.getByRole("button", { name: "数据实践" }).click();
+  await expect(page.getByText("埋点设计之前，先把业务问题说清楚")).toBeVisible();
 });
