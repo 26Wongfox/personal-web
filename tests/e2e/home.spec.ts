@@ -19,3 +19,12 @@ test("core navigation pages are reachable", async ({ page }) => {
   await page.getByRole("button", { name: "数据实践" }).click();
   await expect(page.getByText("埋点设计之前，先把业务问题说清楚")).toBeVisible();
 });
+
+test("project story pages render lifecycle narrative", async ({ page }) => {
+  for (const path of ["/projects/voice-assistant-growth", "/projects/card-retention", "/projects/member-lifecycle"]) {
+    await page.goto(path);
+    await expect(page.getByText("PROJECT LIFECYCLE")).toBeVisible();
+    await expect(page.getByRole("button", { name: /01/ }).first()).toBeVisible();
+    await expect(page.getByText("结果沉淀为下一次判断")).toBeVisible();
+  }
+});
