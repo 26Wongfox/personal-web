@@ -13,7 +13,8 @@
 | P3-002 | 完成经历、项目、文章和联系页面 | Done | 内容盘点 | typecheck/build |
 | P3-003 | 补充真实文章正文和素材图 | Blocked | 本人提供素材 | 内容审阅 |
 | P4-001 | 完成 SEO、响应式和基础可访问性 | In progress | 页面完成 | Evals |
-| P5-001 | GitHub Actions、Vercel、域名 | Blocked | 账号授权 | 线上访问 |
+| P5-001 | Vercel Production 部署 | Done | Vercel 账号授权 | 线上访问 |
+| P5-002 | GitHub 自动部署连接、域名和分析 | Blocked | Hobby team 限制/账号配置 | 线上自动发布 |
 | P6-001 | 公开内容审核 | Done | 本人确认 | `EVALS.md` |
 
 ## 阶段验收

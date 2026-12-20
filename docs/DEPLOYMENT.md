@@ -18,3 +18,12 @@ pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm test:e2e
 ## 内容更新
 
 编辑 `content/profile.ts` 后运行完整质量门禁；新增文章可先在 `content/articles/` 使用 Markdown，第二阶段再接入内容管理系统。每次公开更新同步 `TASKS.md`、`HANDOFF.md` 和 `CHANGELOG.md`。
+
+
+## 当前生产环境
+
+- Production URL：<https://personal-website-public-six.vercel.app>
+- Vercel 项目：`personal-website-public`
+- 部署方式：独立 Vercel 项目，本地源码部署
+- 当前部署状态：Ready
+- 生产验证：`/`、`/projects`、`/writing/ai-analysis-agent-notes`、`/api/health`、`/sitemap.xml`、`/robots.txt` 均返回 HTTP 200。
